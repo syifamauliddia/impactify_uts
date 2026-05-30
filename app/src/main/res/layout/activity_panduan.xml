@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
+        android:background="@color/green_light_bg"
+        app:navigationIcon="@drawable/ic_back">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panduan Penggunaan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_gravity="center"/>
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panduan Relawan (Volunteer)"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/green_primary"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Lengkapi Profil: Pastikan data diri dan minat Anda sudah terisi di menu Profil.\n\n2. Eksplorasi Event: Gunakan fitur Cari untuk menemukan kegiatan sosial yang sesuai dengan minat Anda.\n\n3. Daftar Kegiatan: Klik tombol 'Daftar Sekarang' pada detail event. Beberapa event mungkin memerlukan pembayaran komitmen atau seleksi berkas.\n\n4. Konfirmasi &amp; Pelaksanaan: Pantau menu 'My Event' untuk melihat status pendaftaran. Jika diterima, Anda akan mendapatkan informasi lebih lanjut mengenai koordinasi lapangan.\n\n5. Klaim Sertifikat: Setelah kegiatan selesai dan divalidasi, unduh e-sertifikat Anda di menu Sertifikat."
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="24dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE" android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Panduan Penyelenggara (Organizer)"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/green_primary"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Publikasi Event: Isi formulir pembuatan event dengan detail yang jelas (lokasi, waktu, deskripsi, dan kriteria relawan).\n\n2. Kelola Pendaftar: Buka dashboard event Anda untuk menyetujui atau menolak lamaran relawan.\n\n3. Verifikasi Kehadiran: Saat hari-H, pastikan Anda melakukan absensi relawan melalui sistem.\n\n4. Terbitkan Sertifikat: Setelah event selesai, klik 'Selesaikan Event' untuk memicu penerbitan e-sertifikat bagi relawan yang berkontribusi."
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="24dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE" android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tips Keamanan"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="@color/green_primary"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Selalu lakukan komunikasi melalui platform resmi atau kontak yang tertera di aplikasi.\n• Hindari memberikan informasi pribadi yang sensitif di luar kebutuhan pendaftaran.\n• Laporkan event atau pengguna yang mencurigakan kepada tim dukungan kami."
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

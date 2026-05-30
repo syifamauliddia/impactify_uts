@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Impactify</string>
+    <string name="masuk">Masuk</string>
+    <string name="daftar">Daftar</string>
+    <string name="email">Alamat Email</string>
+    <string name="password">Kata Sandi</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="daftar_sekarang">Daftar Sekarang</string>
+    <string name="sudah_punya_akun">sudah punya akun? </string>
+    <string name="masuk_google">Masuk dengan google</string>
+    <string name="relawan">Relawan\n(Volunteer)</string>
+    <string name="penyelenggara">Penyelenggara\n(Organizer)</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Impactify">
+
+        <activity
+            android:name=".activity.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activity.LoginActivity" android:exported="false" />
+        <activity android:name=".activity.RegisterActivity" android:exported="false" />
+        <activity android:name=".activity.HomeActivity" android:exported="false" />
+        <activity android:name=".activity.SearchActivity" android:exported="false" />
+        <activity android:name=".activity.DetailEventActivity" android:exported="false" />
+        <activity android:name=".activity.ProfileActivity" android:exported="false" />
+        <activity android:name=".activity.EditProfileActivity" android:exported="false" />
+        <activity android:name=".activity.MyEventActivity" android:exported="false" />
+        <activity android:name=".activity.FormPendaftaranActivity" android:exported="false" />
+        <activity android:name=".activity.PaymentActivity" android:exported="false" />
+        <activity android:name=".activity.SuccessActivity" android:exported="false" />
+        <activity android:name=".activity.UbahPasswordActivity" android:exported="false" />
+        <activity android:name=".activity.SertifikatActivity" android:exported="false" />
+        <activity android:name=".activity.BantuanActivity" android:exported="false" />
+        <activity android:name=".activity.EventTersimpanActivity" android:exported="false" />
+        <activity android:name=".activity.PanduanActivity" android:exported="false" />
+        <activity android:name=".activity.FAQActivity" android:exported="false" />
+
+    </application>
+
+</manifest>

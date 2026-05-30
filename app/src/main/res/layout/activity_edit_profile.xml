@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D1E4D1"
+        android:padding="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@null"
+            android:src="@drawable/ic_back"
+            app:tint="@color/green_primary" />
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/imgEditProfile"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/ic_launcher_foreground" />
+
+        <TextView
+            android:id="@+id/tvNamaDisplay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/imgEditProfile"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="12dp"
+            android:text=""
+            android:textAlignment="center"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_primary" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email" android:textStyle="bold" />
+            <EditText android:id="@+id/etEmailProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_input_profile" android:padding="12dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No. Handphone" android:textStyle="bold" />
+            <EditText android:id="@+id/etPhoneProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_input_profile" android:padding="12dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tanggal Lahir" android:textStyle="bold" />
+            <EditText android:id="@+id/etBirthProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_input_profile" android:padding="12dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Alamat" android:textStyle="bold" />
+            <EditText android:id="@+id/etAddressProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_input_profile" android:padding="12dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pendidikan" android:textStyle="bold" />
+            <EditText android:id="@+id/etEducationProfile" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_input_profile" android:padding="12dp" android:layout_marginTop="4dp" android:layout_marginBottom="12dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jenis Kelamin" android:textStyle="bold" />
+            <RadioGroup android:id="@+id/rgGender" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="4dp">
+                <RadioButton android:id="@+id/rbLaki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Laki-Laki" android:layout_weight="1" />
+                <RadioButton android:id="@+id/rbPerempuan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Perempuan" android:layout_weight="1" />
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/btnSimpanProfile"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="24dp"
+                android:text="Simpan"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/green_primary"
+                app:cornerRadius="12dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

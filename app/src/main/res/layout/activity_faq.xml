@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
+        android:background="@color/green_light_bg"
+        app:navigationIcon="@drawable/ic_back">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FAQ (Pertanyaan Umum)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_gravity="center"/>
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Section 1 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pendaftaran &amp; Profil"
+                android:padding="12dp"
+                android:background="@drawable/bg_tab"
+                android:layout_marginBottom="12dp"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="T: Apakah saya bisa mendaftar sebagai Relawan dan Organizer sekaligus?\nJ: Saat ini, satu akun hanya bisa terikat pada satu peran. Jika ingin berganti peran, Anda harus menghubungi admin atau membuat akun baru dengan email berbeda.\n\nT: Bagaimana cara mengubah foto profil?\nJ: Buka menu Profil, klik tombol 'Edit Profil', lalu ketuk pada ikon foto untuk memilih gambar baru dari galeri Anda."
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="20dp"
+                android:paddingHorizontal="8dp"/>
+
+            <!-- Section 2 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sertifikat &amp; Validasi"
+                android:padding="12dp"
+                android:background="@drawable/bg_tab"
+                android:layout_marginBottom="12dp"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="T: Kapan saya mendapatkan sertifikat?\nJ: Sertifikat akan tersedia secara otomatis di menu 'Sertifikat' setelah Organizer memvalidasi kehadiran dan kontribusi Anda dalam event tersebut.\n\nT: Mengapa jam kontribusi saya belum bertambah?\nJ: Jam kontribusi akan diperbarui setelah event selesai dan status keikutsertaan Anda diubah menjadi 'Selesai' oleh pihak penyelenggara."
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="20dp"
+                android:paddingHorizontal="8dp"/>
+
+            <!-- Section 3 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Masalah Event &amp; Pembayaran"
+                android:padding="12dp"
+                android:background="@drawable/bg_tab"
+                android:layout_marginBottom="12dp"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="T: Apakah saya bisa membatalkan pendaftaran event?\nJ: Pembatalan dapat dilakukan maksimal 2 hari sebelum event dimulai melalui menu 'My Event'.\n\nT: Bagaimana jika saya sudah membayar tapi status belum berubah?\nJ: Pastikan Anda telah mengunggah bukti transfer yang valid. Proses verifikasi biasanya memakan waktu 1x24 jam."
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="20dp"
+                android:paddingHorizontal="8dp"/>
+
+            <!-- Section 4 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Akun &amp; Keamanan"
+                android:padding="12dp"
+                android:background="@drawable/bg_tab"
+                android:layout_marginBottom="12dp"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="T: Bagaimana cara mengamankan akun saya?\nJ: Gunakan password yang kuat dan jangan berikan kode OTP atau kredensial login Anda kepada siapapun, termasuk pihak yang mengatasnamakan Impactify.\n\nT: Lupa password?\nJ: Klik 'Lupa Password' pada halaman login dan ikuti langkah pemulihan melalui email terdaftar."
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="16dp"
+                android:paddingHorizontal="8dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

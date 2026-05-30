@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/green_light_bg"
+        app:title="Swara Semesta"
+        app:titleTextColor="@color/text_primary"
+        app:navigationIcon="@drawable/ic_back"/>
+
+    <!-- Step indicator -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="① Isi Data Diri"
+            android:textColor="@color/green_primary"
+            android:textStyle="bold"
+            android:textSize="12sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="  ——  Ringkasan  ——  Pembayaran"
+            android:textColor="@color/gray_hint"
+            android:textSize="12sp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Silakan lengkapi formulir pendaftaran dengan data yang benar dan lengkap untuk mengikuti kegiatan"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Data Pendaftar"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- NIK KTP -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NIK KTP" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNIK"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Nomor Induk KTP (NIK)"
+                    android:inputType="number" android:maxLength="16"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Nama Lengkap -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nama Lengkap" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNamaLengkap"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Nama Lengkap"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Kota Lahir -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Kota Lahir" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etKotaLahir"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Kota Lahir"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Tanggal Lahir -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tanggal Lahir" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTanggalLahir"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="dd/mm/yyyy"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Nomor WhatsApp -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nomor WhatsApp" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etWhatsApp"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="08xxxxxx"
+                    android:inputType="phone"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Email -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Email" android:textSize="13sp" android:textColor="@color/text_secondary"/>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:layout_marginBottom="12dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEmailDaftar"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Masukkan email anda"
+                    android:inputType="textEmailAddress"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer Total + Tombol -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:background="@color/white"
+        android:elevation="8dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Total" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:id="@+id/tvTotal"
+                android:text="Rp. 75.000" android:textSize="16sp"
+                android:textStyle="bold" android:textColor="@color/text_primary"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLanjutkan"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Lanjutkan"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary"
+            style="@style/Widget.MaterialComponents.Button"/>
+    </LinearLayout>
+
+</LinearLayout>
